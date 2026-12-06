@@ -1,0 +1,39 @@
+# PlatformIO
+.pio/
+.platformio/
+platformio.local.ini
+
+# Build artefacts
+*.elf
+*.bin
+*.hex
+*.map
+*.lst
+*.list
+*.o
+*.d
+*.su
+*.i
+*.s
+build/
+dist/
+
+# IDE and editor
+.vscode/
+.idea/
+*.code-workspace
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Temporary / local files
+*.log
+*.swp
+*.swo
+*~
+
+# Documentation output
+/site/
+/.cache/

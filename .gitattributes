@@ -1,0 +1,12 @@
+# Normalise text files across development platforms.
+* text=auto eol=lf
+
+# Binary assets and generated manufacturing files.
+*.png binary
+*.jpg binary
+*.jpeg binary
+*.gif binary
+*.pdf binary
+*.zip binary
+*.gz binary
+*.7z binary

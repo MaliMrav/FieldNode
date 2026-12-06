@@ -1,0 +1,26 @@
+site_name: FieldNode
+site_description: Low-power, modular wireless sensor platform
+repo_url: https://github.com/MaliMrav/fieldnode
+edit_uri: edit/main/docs/
+
+theme:
+  name: material
+  features:
+    - navigation.sections
+    - navigation.indexes
+    - content.code.copy
+
+nav:
+  - Home: index.md
+  - Architecture: architecture/README.md
+  - Hardware: hardware/README.md
+  - Firmware: firmware/README.md
+  - Radio protocol: protocol/README.md
+  - Development: development/README.md
+  - Decisions: decisions/README.md
+
+markdown_extensions:
+  - admonition
+  - attr_list
+  - pymdownx.details
+  - pymdownx.superfences
