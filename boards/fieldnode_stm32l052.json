@@ -21,10 +21,7 @@
     "maximum_size": 32768,
     "protocol": "stlink",
     "protocols": [
-      "stlink",
-      "jlink",
-      "cmsis-dap",
-      "blackmagic"
+      "stlink"
     ]
   },
   "url": "https://github.com/MaliMrav/fieldnode",
