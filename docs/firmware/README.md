@@ -35,5 +35,5 @@ Kanflo's RFM69CW driver and RF link layer are the initial reference. Porting is
 to be incremental: establish a known-good PlatformIO build, compare behaviour
 with upstream, then introduce FieldNode-specific changes behind tests.
 
-See [third-party notices](../../THIRD_PARTY_NOTICES.md) and the
-[radio protocol notes](../protocol/README.md).
+See the [root-level third-party notices](https://github.com/MaliMrav/fieldnode/blob/main/THIRD_PARTY_NOTICES.md)
+and the [radio protocol notes](../protocol/README.md).
