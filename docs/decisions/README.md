@@ -1,9 +1,9 @@
 # Architecture decision records
 
 Significant design choices are recorded in the repository's
-[architectural history](../../ARCHITECTURAL_HISTORY.md). Focused records will
-be added here when a decision needs a fuller statement of context, options,
-consequences and reconsideration criteria.
+[architectural history](https://github.com/MaliMrav/fieldnode/blob/main/ARCHITECTURAL_HISTORY.md).
+Focused records will be added here when a decision needs a fuller statement of
+context, options, consequences and reconsideration criteria.
 
 Current decisions and design directions:
 
